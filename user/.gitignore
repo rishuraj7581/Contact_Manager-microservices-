@@ -1,0 +1,32 @@
+# Node.js dependencies
+node_modules/
+
+# Environment files
+.env
+.env.dev
+
+# Log files
+*.log
+
+# OS files
+.DS_Store
+
+# Package-lock and Yarn lock
+package-lock.json
+yarn.lock
+
+# Build output (if any)
+dist/
+build/
+
+# NPM / Yarn configuration files
+.npm/
+.yarn/
+
+# IDE/editor files (if using VSCode or others)
+.vscode/
+.idea/
+
+# Misc files
+*.bak
+*.swp
